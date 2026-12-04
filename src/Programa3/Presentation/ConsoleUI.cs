@@ -13,6 +13,7 @@ public sealed class ConsoleUI
 
     private readonly bool _supportsAnsi =
         !Console.IsOutputRedirected &&
+        Environment.GetEnvironmentVariable("TERM") != "dumb" &&
         (Environment.GetEnvironmentVariable("TERM") != null ||
          Environment.GetEnvironmentVariable("WT_SESSION") != null);
 

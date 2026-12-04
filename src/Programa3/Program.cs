@@ -57,11 +57,11 @@ internal static class Program
             }
             catch (Exception ex) when (
                 ex is IOException or
+                ArithmeticException or
                 UnauthorizedAccessException or
                 ArgumentException or
                 FormatException or
                 InvalidOperationException or
-                OverflowException or
                 NotSupportedException)
             {
                 UI.ShowError(ex.Message);

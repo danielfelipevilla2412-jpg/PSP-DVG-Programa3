@@ -19,15 +19,22 @@ public sealed class RegressionService
 
         double sumX = 0;
         double sumY = 0;
+        DataPair? firstPair = null;
+        bool variesX = false;
+        bool variesY = false;
 
         foreach (var pair in pairs)
         {
-            if (!double.IsFinite(pair.X) ||
+            if (pair is null || !double.IsFinite(pair.X) ||
                 !double.IsFinite(pair.Y))
             {
                 throw new ArgumentException(
                     "Los datos deben ser números finitos.");
             }
+
+            firstPair ??= pair;
+            variesX |= pair.X != firstPair.X;
+            variesY |= pair.Y != firstPair.Y;
 
             sumX += pair.X;
             sumY += pair.Y;
@@ -60,14 +67,25 @@ public sealed class RegressionService
                 "Los datos exceden la capacidad numérica.");
         }
 
-        if (sxx == 0)
+        if (!variesX)
             throw new InvalidOperationException(
                 "La regresión es indefinida: X no presenta variación.");
+
+        if (sxx == 0 || (variesY && syy == 0))
+            throw new ArithmeticException(
+                "La variacion es demasiado pequena para calcular la regresion.");
+
+        if (!variesY)
+        {
+            meanY = firstPair!.Y;
+            sxy = 0;
+            syy = 0;
+        }
 
         double beta1 = sxy / sxx;
         double beta0 = meanY - beta1 * meanX;
 
-        double? r = syy == 0
+        double? r = !variesY
             ? null
             : Math.Clamp(
                 sxy / Math.Sqrt(sxx) / Math.Sqrt(syy),
