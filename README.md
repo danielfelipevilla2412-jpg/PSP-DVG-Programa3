@@ -1,26 +1,41 @@
 # PSP-DVG-Programa3
 
-## PSP_03 — REGRESSION ENGINE
+Programa de consola para calcular regresión lineal, correlación y predicciones estadísticas.
 
-Aplicación de consola para calcular regresión lineal,
-correlación y predicciones estadísticas.
-
-## Tecnologías
-
-- C#
-- .NET 9
-- xUnit
-- Git y GitHub
-
-## Metodología
-
-Personal Software Process (PSP1).
+Lenguaje: C# / .NET 9.
+Metodología: PSP1.
 
 ## Funcionalidades
 
-- Almacenamiento de pares de datos en una lista enlazada.
-- Cálculo de los parámetros Beta 0 y Beta 1.
-- Cálculo del coeficiente de correlación r.
-- Cálculo del coeficiente de determinación r².
-- Predicción estadística.
-- Validación mediante pruebas automatizadas.
+- Almacenar pares de datos en una lista enlazada.
+- Calcular Beta 0 y Beta 1.
+- Calcular r y r².
+- Obtener la predicción Yk.
+- Ingresar datos manualmente o desde archivos.
+- Ejecutar los cuatro casos oficiales.
+
+## Ejecución
+
+    dotnet run --project src/Programa3/Programa3.csproj
+
+## Pruebas
+
+    dotnet test PSP-DVG-Programa3.slnx
+
+Resultados registrados:
+
+- 37 pruebas automatizadas aprobadas.
+- 9 grupos de pruebas funcionales aprobados.
+- 4 casos oficiales correctos.
+
+## Documentación
+
+- [Requisitos](docs/requisitos.md).
+- [Criterios de aceptación](docs/criterios_aceptacion.md).
+- [Diseño](docs/diseno.md).
+- [Diseño de pruebas](docs/diseno_pruebas.md).
+- [Estimación PROBE](docs/estimacion_probe.md).
+- [Estándar de conteo](docs/estandar_conteo.md).
+- [Informe de pruebas](docs/informe_pruebas.md).
+- [PPS](docs/resumen_pps.md).
+- [PIP](docs/pip.md).

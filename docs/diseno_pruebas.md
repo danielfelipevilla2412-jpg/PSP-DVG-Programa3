@@ -49,5 +49,4 @@ documentarán las diferencias por redondeo.
 
 ## Estado
 
-Pruebas diseñadas, pendientes de implementación
-y ejecución.
+Pruebas ejecutadas. Se aprobaron 37 pruebas automatizadas y 9 grupos funcionales. Consultar [informe de pruebas](informe_pruebas.md).
