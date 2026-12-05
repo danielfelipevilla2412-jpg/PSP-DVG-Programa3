@@ -48,3 +48,31 @@ Programa 2 y los tamaños históricos preliminares.
 
 Las estimaciones deberán contrastarse con las
 mediciones reales durante el postmortem.
+
+## Evaluación de resultados - Postmortem
+
+| Indicador | Plan | Real | Desviación |
+|---|---:|---:|---:|
+| LOC nuevas | 370 | 475 | +28.38% |
+| LOC modificadas | 2 | 2 | 0% |
+| LOC reutilizadas | 45 | 45 | 0% |
+| LOC añadidas y modificadas | 372 | 477 | +28.23% |
+| LOC totales | 417 | 522 | +25.18% |
+| Tiempo registrado (min) | 240 | 244 | +1.67% |
+| Productividad (LOC/h) | 93 | 117.30 | +26.12% |
+
+### Análisis de desviaciones
+
+- El tamaño real superó la estimación en 105 LOC.
+- La principal desviación se presentó en ConsoleUI,
+  debido a la ampliación y rediseño de la interfaz.
+- Se reutilizaron 45 LOC sin cambios del Programa 1.
+- Se modificaron 2 LOC correspondientes a namespaces.
+- Se contabilizaron 323 LOC de pruebas por separado.
+- El conteo se realizó mediante PSP-DVG-Programa2.
+- La clasificación del código se basó en su procedencia
+  reportada y las comparaciones entre programas.
+- Los indicadores temporales son provisionales hasta
+  finalizar la consolidación del registro de tiempos.
+- Los datos históricos utilizados en PROBE C presentan
+  limitaciones de comparabilidad.

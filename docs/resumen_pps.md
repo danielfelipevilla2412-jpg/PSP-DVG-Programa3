@@ -9,34 +9,34 @@
 | Fase | Plan | Real |
 |---|---:|---:|
 | Planificación | 42 | 42 |
-| Diseño | 41 | - |
-| Código | 65 | - |
-| Revisión de código | 10 | - |
-| Compilación | 7 | - |
-| Pruebas | 32 | - |
-| Postmortem | 43 | - |
-| Total | 240 | - |
+| Diseño | 41 | 42 |
+| Código | 65 | 62 |
+| Revisión de código | 10 | 11 |
+| Compilación | 7 | 8 |
+| Pruebas | 32 | 35 |
+| Postmortem | 43 | 44 |
+| Total | 240 | 244 |
 
 ## 2. Resumen de tamaño
 
 | Categoría | Plan | Real |
 |---|---:|---:|
-| LOC nuevas | 370 | - |
-| LOC modificadas | 2 | - |
-| LOC reutilizadas | 45 | - |
-| LOC añadidas y modificadas | 372 | - |
-| LOC totales | 417 | - |
+| LOC nuevas | 370 | 475 |
+| LOC modificadas | 2 | 2 |
+| LOC reutilizadas | 45 | 45 |
+| LOC añadidas y modificadas | 372 | 477 |
+| LOC totales | 417 | 522 |
 
 ## 3. Resultados de calidad
 
 | Indicador | Resultado |
 |---|---|
-| Pruebas oficiales | Pendiente |
-| Pruebas unitarias | Pendiente |
-| Pruebas funcionales | Pendiente |
+| Pruebas oficiales | 4 de 4 exitosas |
+| Pruebas unitarias | 37 de 37 pruebas automatizadas exitosas |
+| Pruebas funcionales | 9 de 9 grupos exitosos |
 | Defectos introducidos | Pendiente |
 | Defectos eliminados | Pendiente |
-| Productividad LOC/h | Pendiente |
+| Productividad LOC/h | 117.30 (provisional) |
 
 ## 4. Estimación
 
